@@ -1,0 +1,7 @@
+path: datasets/orange_cones
+train: train/images
+val: valid/images
+test: test/images
+nc: 1
+names:
+  0: traffic_cone
